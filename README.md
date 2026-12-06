@@ -60,10 +60,6 @@ bytesized/
     └── bytesized.py      # bonus: a terminal version in Python
 ```
 
-## Learn how it's built
-
-[`docs/BUILD_GUIDE.md`](docs/BUILD_GUIDE.md) walks through the app in 13 phases and 43 steps, from a blank HTML file to spaced repetition, subnet math, safe handling of user input and publishing. Each step has the key code and a "Why it works" explanation.
-
 ## Notes
 
 - **Class leaderboard and cloud save** use a shared database that is only available when the app runs as a shared page on claude.ai. On GitHub Pages (or when opened as a local file) those two features are hidden automatically, and everything else works.
